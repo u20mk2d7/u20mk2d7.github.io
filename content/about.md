@@ -21,3 +21,4 @@ slug: "about"
 - [Codeforces](https://codeforces.com/profile/u20mk2d7)
 - [VNOI Online Judge](https://oj.vnoi.info/user/u20mk2d7)
 - [CSES](https://cses.fi/user/391678)
+- [DMOJ](https://dmoj.ca/user/u20mk2d7)
